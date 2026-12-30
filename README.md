@@ -1,6 +1,10 @@
-# Los Redondos en datos
+# ¿El Indio cambió su forma de escribir?
 
-¿Cambió la forma de escribir del Indio Solari a lo largo de los discos de Patricio Rey y sus Redonditos de Ricota? Medí las letras de 30 canciones de 10 discos (1985-2000), con Python y sin librerías externas.
+*Proyecto 5 de mi serie de 10 proyectos de datos.*
+
+Medí las letras de 30 canciones de Patricio Rey y sus Redonditos de Ricota, 3 por cada uno de sus 10 discos (1985-2000). Las palabras no muestran un cambio claro, pero los renglones se repiten mucho menos desde 1989. Está hecho en Python, sin librerías externas.
+
+![El Indio dejó de repetir tanto sus estribillos](img/redondos.png)
 
 ## Qué encontré
 
